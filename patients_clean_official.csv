@@ -1,0 +1,966 @@
+patient_id,first_name,last_name,gender,birth_date,state,insurance_type,registration_date
+P100172,Luis,Martin,Male,1969-12-19,,Private Insurance,2022-05-14
+P100330,Evelyn,James,,1954-05-08,California,,2026-03-19
+P100353,Elizabeth,Walker,Female,1942-09-07,New Jersey,Medicaid,2026-04-10
+P100842,Linda,Thompson,Female,1965-05-04,,Private Insurance,2025-09-11
+P100463,Jacob,McCarthy,Male,1971-04-07,Texas,Self Pay,2026-04-12
+P100845,Miguel,Reed,Male,1982-09-18,New York,Private Insurance,2025-08-02
+P100900,Arjun,Martin,Male,1950-04-16,New Jersey,Medicare,2016-03-15
+P100388,Daniel,Singh,Male,2005-05-07,New York,Medicaid,2023-07-19
+P100114,Ashley,,Female,1975-03-28,New Jersey,Medicare,
+P100775,Mia,Edwards,Female,1941-08-18,New Jersey,Medicare,2020-02-17
+P100452,,Kelly,Male,2000-01-06,New Hampshire,Medicaid,2026-04-13
+P100542,Ashley,Patel,Female,1978-12-01,New Jersey,Tricare,2017-01-25
+P100221,Diane,Gonzalez,Female,1948-11-21,Oregon,Medicare,2016-12-29
+P100429,Olivia,Singh,Female,1994-12-24,Texas,Private Insurance,2022-12-23
+P100537,Amy,Turner,Female,1976-12-02,New Jersey,Tricare,2016-07-04
+P100779,Roger,Cook,Male,1971-05-04,Maryland,Medicaid,2021-10-03
+P100596,Fatima,Collins,Female,1971-01-15,Maryland,Private Insurance,2018-12-12
+P100239,Donald,Hill,Male,1993-12-01,Ohio,,2019-06-15
+P100559,Nicole,Torres,Female,1982-01-28,New York,Self Pay,2022-10-31
+P100419,Hannah,Robinson,Female,1954-07-20,Connecticut,Medicare,2023-11-08
+P100310,Douglas,Cook,Male,1948-10-03,Arizona,Medicare,2025-09-14
+P100456,Zachary,Ramirez,Male,1958-04-29,New Jersey,Private Insurance,2025-09-19
+P100033,Emma,Hernandez,Female,1978-03-06,New Jersey,Private Insurance,2019-06-14
+P100273,Sarah,Scott,Female,1984-03-21,Pennsylvania,Medicaid,2023-06-16
+P100788,Kelly,Sanchez,Female,1933-09-01,New Jersey,Medicare,2023-06-30
+P100908,Ronald,Hernandez,Male,1950-06-13,Texas,Medicare,2020-09-17
+P100270,Katherine,Wright,Female,1949-07-25,New Jersey,Medicare,2015-05-20
+P100119,Judith,Campbell,Female,1987-08-04,New Jersey,Medicaid,2022-05-25
+P100736,Jerry,Hall,Male,1982-06-22,New Jersey,Medicaid,2020-11-26
+P100387,Ethan,Wood,,1992-03-08,New York,Private Insurance,2023-01-23
+P100926,Brian,Reed,Male,1968-01-12,New York,Private Insurance,2025-09-26
+P100649,Anthony,Cooper,Male,1957-10-21,Pennsylvania,Medicare,2023-02-15
+P100932,Ximena,Parker,Female,1999-03-24,New Jersey,Private Insurance,2023-11-27
+P100816,Miguel,Brooks,Male,1993-01-08,Pennsylvania,Private Insurance,2025-10-19
+P100339,Janet,McCarthy,Female,1968-04-03,New York,Private Insurance,2023-01-10
+P100717,Diane,Adams,Female,2003-04-26,New York,Private Insurance,2023-07-21
+P100121,Anna,Ward,Female,1969-08-25,New Jersey,Self Pay,2024-10-02
+P100002,Sarah,Hernandez,Female,1997-06-30,New Jersey,Tricare,2023-01-21
+P100884,Victoria,Rodriguez,Female,1937-01-27,California,Medicare,2016-09-05
+P100574,Carolyn,Jones,Female,1986-11-14,Pennsylvania,Tricare,2024-10-12
+P100546,Steven,Robinson,Male,1985-01-02,Pennsylvania,Medicaid,2020-03-15
+P100631,Pamela,Smith,Female,1981-09-24,,Private Insurance,2023-09-16
+P100024,Daniel,Adams,Male,,Georgia,Medicare,2021-11-10
+P100756,Brian,Scott,Male,1998-03-27,North Dakota,Private Insurance,2025-06-16
+P100482,Laura,Rodriguez,Female,1980-01-08,California,Private Insurance,2023-04-18
+P100630,Andrew,Williams,Male,1961-05-09,New York,Private Insurance,2025-08-16
+P100705,Kevin,Baker,Male,1978-11-10,Virginia,Private Insurance,2018-04-30
+P100664,Deborah,Gray,Female,2000-07-13,Connecticut,Medicaid,2024-11-08
+P100196,Emma,Richardson,Female,1943-03-19,New York,Tricare,2020-07-14
+P100901,Wei,Clark,Male,1951-09-26,Massachusetts,Medicare,2019-04-03
+P100098,Stephen,Allen,Male,1969-06-16,New York,Medicare,2026-08-30
+P100145,Rachel,Davis,Female,1975-04-26,,Private Insurance,2020-05-15
+P100947,Christina,Williams,Female,1973-12-18,Virginia,Private Insurance,2019-11-15
+P100689,Roger,Howard,Male,1957-02-23,,Medicare,2025-11-10
+P100384,Samantha,Bennett,Female,1990-05-29,Pennsylvania,Private Insurance,2022-07-18
+P100820,Dennis,Haddad,Male,1967-01-12,,Private Insurance,2025-01-05
+P100769,Lisa,Anderson,Female,1944-01-07,California,Medicare,2017-10-16
+P100646,Heather,Phillips,Female,1942-10-23,Florida,Medicaid,2023-03-26
+P100143,Angela,Okafor,Female,1955-05-27,California,,2019-06-24
+P100008,Raymond,Peterson,Male,1977-01-21,Ohio,Private Insurance,2021-05-26
+P100050,Donna,Green,Female,1956-04-04,,Private Insurance,2018-04-10
+P100675,Dennis,Ross,Male,1952-02-02,New York,Medicare,2024-04-17
+P100505,Kevin,Collins,Male,1951-08-13,Idaho,Medicare,2025-09-20
+P100296,Michelle,Wang,Female,1943-11-11,Maryland,Medicaid,2018-08-07
+P100217,Christian,Adams,Male,1957-04-18,New York,Medicare,2023-01-19
+P100227,Zachary,Rivera,Male,1936-11-09,Indiana,Medicare,2019-10-13
+P100499,Samantha,Schmidt,Female,1950-11-11,Maine,Medicare,2021-07-28
+P100468,Jerry,Nelson,,1992-07-28,North Carolina,Private Insurance,2021-06-08
+P100231,Steven,Miller,Male,1983-03-19,Illinois,Private Insurance,2017-02-02
+P100488,Larry,Myers,Male,1984-10-21,Maryland,Medicaid,2018-09-25
+P100506,John,Haddad,Male,1964-11-13,Iowa,Private Insurance,2021-06-12
+P100519,Megan,Moore,Female,1944-06-30,Maryland,Medicare,2024-01-16
+P100063,Gloria,Ramirez,Female,1989-06-23,New Jersey,Medicare,2022-03-28
+P100593,Justin,Cruz,Male,1993-03-02,New Jersey,Medicaid,2024-04-17
+P100927,Christina,Hernandez,Female,1992-12-31,New York,Medicaid,2018-07-27
+P100823,Cynthia,Edwards,Female,1993-08-21,Colorado,Private Insurance,2021-04-15
+P100139,Joan,Robinson,,1946-06-02,Florida,Medicare,2022-12-01
+P100458,Sharon,Carter,Female,1997-10-28,,,2026-07-10
+P100759,Patrick,Sanders,Male,1986-10-17,Pennsylvania,Private Insurance,2019-06-15
+P100768,Mark,Ruiz,Male,1962-01-01,New York,Private Insurance,2024-11-16
+P100187,William,Watson,Male,1967-06-17,Florida,Private Insurance,2016-05-07
+P100444,Joshua,Sanchez,Male,1966-08-06,New Jersey,Medicaid,2025-11-03
+P100396,Diego,Ortiz,Male,1958-11-22,New York,Private Insurance,2023-11-14
+P100314,Christian,Campbell,Male,1973-03-11,Massachusetts,Private Insurance,2018-01-31
+P100794,Hiroshi,Harris,Male,1934-03-27,New Jersey,Medicare,2019-12-30
+P100023,Stephanie,Diaz,Female,1939-04-24,Michigan,Medicare,2021-07-28
+P100250,Alexander,Green,Male,1960-05-24,Rhode Island,Private Insurance,2025-06-11
+P100146,Betty,Gray,Female,2004-08-09,New York,Tricare,2025-07-01
+P100659,Evelyn,,Female,1948-10-15,Illinois,Medicare,2022-09-11
+P100274,Christina,Williams,Female,1999-04-12,Connecticut,Private Insurance,2022-11-07
+P100298,Melissa,Cooper,Female,1958-09-08,Maine,Medicare,2024-01-14
+P100813,Patricia,Castillo,Female,1997-05-17,New York,Self Pay,2023-12-23
+P100416,Kimberly,Wang,Female,1971-05-11,Maryland,Medicaid,2024-02-14
+P100378,Mark,Ramirez,Male,1959-09-17,New York,Private Insurance,2017-07-15
+P100944,Kathleen,Brown,Female,1988-09-18,Ohio,Private Insurance,2023-08-23
+P100329,Julie,Mendoza,Female,1991-11-16,New York,Tricare,2025-12-24
+P100103,,Taylor,Female,1961-05-11,South Dakota,Private Insurance,2026-06-19
+P100404,Jerry,Gomez,Male,1965-12-05,California,Private Insurance,2025-12-25
+P100677,Cheryl,Campbell,Female,1952-10-22,New Jersey,Private Insurance,
+P100390,Kyle,Rogers,Male,1949-03-24,New York,,2023-07-19
+P100333,Ethan,Morales,Male,1999-02-12,Massachusetts,Self Pay,2020-06-08
+P100068,Andre,,Male,1950-10-19,New York,Medicare,2019-04-25
+P100367,Christine,Phillips,Female,1994-04-05,California,Private Insurance,2021-06-15
+P100585,Margaret,Ross,Female,2003-11-01,Texas,,2024-03-21
+P100871,Justin,Lee,Male,1940-03-09,New Jersey,Medicare,2021-11-17
+P100726,Michelle,O'Brien,Female,1957-01-15,Virginia,Self Pay,2016-07-19
+P100348,Andre,Carter,Male,1998-01-15,New York,Medicaid,2024-07-12
+P100824,Christina,Walker,Female,1965-06-27,New York,Self Pay,2021-05-26
+P100566,Brenda,Allen,,1977-08-03,New York,Private Insurance,2023-04-08
+P100341,Patricia,Diaz,Female,1963-09-03,New York,Private Insurance,2023-11-22
+P100246,Ruth,Thomas,Female,1948-09-06,Florida,Medicare,2023-07-12
+P100560,Catherine,Price,Female,1950-12-30,California,Medicare,2018-05-01
+P100226,Sarah,Miller,Female,1943-06-25,Connecticut,Medicare,2018-06-25
+P100943,George,Phillips,Male,1986-05-30,Pennsylvania,,2025-06-26
+P100029,Gerald,Cruz,Male,1991-08-06,New Hampshire,Private Insurance,2022-09-11
+P100825,Joan,Kowalski,Female,1954-07-07,New York,Medicare,2020-01-19
+P100906,Brian,Schmidt,Male,1948-04-18,Illinois,Medicare,2018-09-03
+P100412,Gerald,Wright,Male,1950-07-27,New York,Medicare,2015-09-23
+P100848,Rachel,Chen,Female,1998-09-27,New York,,2025-09-30
+P100534,Brian,Baker,Male,,New York,Private Insurance,2025-06-08
+P100346,Larry,Wang,Male,1985-03-18,Georgia,Private Insurance,
+P100732,Douglas,Haddad,Male,1937-01-08,Georgia,Medicare,2024-04-07
+P100381,Jason,Roberts,Male,1982-09-17,New Jersey,Private Insurance,
+P100164,Maria,Nelson,Female,1951-05-04,Rhode Island,Medicare,2022-03-26
+P100293,Aaliyah,Morales,Female,1985-04-26,Pennsylvania,,2019-03-19
+P100336,Fatima,Kelly,Female,,California,Private Insurance,2021-06-12
+P100721,Deborah,Cooper,Female,1982-02-06,New York,Private Insurance,2024-10-14
+P100194,Margaret,Martin,Female,1946-11-11,North Carolina,Medicare,2025-09-05
+P100963,Harold,Nakamura,Male,1971-09-07,New Jersey,Medicaid,2022-01-14
+P100061,Malik,Brown,Male,1992-03-27,New York,Medicaid,2017-07-18
+P100771,Larry,Cox,Male,1951-07-19,Ohio,Medicare,2017-12-24
+P100800,Gerald,Kelly,Male,1988-04-15,Georgia,Private Insurance,2022-10-08
+P100282,Judith,Lewis,Female,1976-02-09,,Private Insurance,2021-10-17
+P100656,Fatima,Lopez,Female,2000-06-22,,Private Insurance,2018-09-03
+P100467,Joan,Scott,Female,2002-07-06,New York,Medicaid,2025-07-31
+P100892,James,Rogers,Male,1958-09-14,Connecticut,Medicaid,
+P100690,Terry,Okafor,Male,1959-11-29,California,Medicare,2025-01-12
+P100395,Elizabeth,Torres,Female,1997-01-01,New Jersey,Private Insurance,2025-11-05
+P100254,Nicholas,Chavez,Male,1996-12-25,Florida,Private Insurance,2026-06-09
+P100576,James,Peterson,Male,1950-02-02,New York,Medicare,2019-02-22
+P100953,Eric,Patel,Male,1953-03-10,Connecticut,Medicare,2023-10-08
+P100660,Jennifer,Haddad,Female,1963-03-22,New Jersey,Private Insurance,2022-06-24
+P100085,Emily,Myers,Female,1997-12-09,Nevada,Medicaid,2020-01-10
+P100655,Alexander,Adams,Male,1976-07-07,New Jersey,Private Insurance,2019-03-09
+P100529,Dorothy,Brooks,Female,1982-10-13,New York,Private Insurance,2023-12-28
+P100495,Megan,Davis,Female,1965-08-25,,Medicaid,2026-10-07
+P100934,Malik,Allen,Male,1991-05-25,New Jersey,Private Insurance,2025-12-26
+P100830,Douglas,Sullivan,Male,1985-11-25,New Jersey,Private Insurance,2021-09-30
+P100605,Aaliyah,Adams,Female,1978-11-12,Michigan,Private Insurance,2020-05-02
+P100225,Shirley,Clark,Female,1984-05-08,North Carolina,Medicaid,2022-09-08
+P100521,Daniel,Ramirez,Male,1939-12-08,Connecticut,Medicare,2019-07-14
+P100782,Jack,Price,Male,1989-02-10,Maryland,Self Pay,2021-12-01
+P100657,Zachary,Wood,Male,1948-09-29,California,Medicare,2023-05-25
+P100377,Daniel,Nelson,Male,1939-05-03,Massachusetts,Medicare,2026-02-15
+P100556,Carolyn,Green,Female,1988-02-08,New York,Private Insurance,2026-04-24
+P100834,Brenda,Flores,Female,1994-11-03,New York,Private Insurance,2020-02-29
+P100638,Wei,Green,Male,1972-02-15,New York,Private Insurance,2021-09-12
+P100030,Virginia,Harris,Female,1949-09-13,New York,Medicare,2020-09-23
+P100235,Sofia,Baker,Female,1943-08-20,Pennsylvania,Medicaid,2016-02-20
+P100211,Tyler,Hall,Male,1965-07-25,Virginia,Medicaid,2021-12-06
+P100072,Steven,Cox,Male,1940-04-20,Massachusetts,Medicare,
+P100905,Judith,Smith,Female,1950-10-28,New Jersey,Medicare,2023-07-11
+P100930,Roger,Nelson,Male,1931-10-29,California,Medicare,2024-02-03
+P100899,Roger,Jackson,Male,2003-07-07,Florida,Private Insurance,2021-09-17
+P100100,Anna,Young,Female,1979-03-13,Ohio,Private Insurance,2016-01-10
+P100097,,Ramos,Male,1996-03-01,Connecticut,Private Insurance,2025-04-18
+P100040,Julie,Edwards,Female,1981-12-23,Connecticut,,2017-03-29
+P100838,Emily,Perez,Female,2007-08-16,New Jersey,Private Insurance,2025-10-27
+P100455,Jose,Phillips,Male,1963-02-16,Connecticut,Private Insurance,2026-02-06
+P100067,Ruth,Adams,Female,1996-11-30,New York,Self Pay,2015-03-24
+P100003,Elizabeth,Schmidt,Female,1957-11-21,Pennsylvania,Medicare,2026-05-03
+P100345,Dennis,Thomas,Male,1995-04-08,Massachusetts,Private Insurance,2024-11-05
+P100763,Miguel,Brooks,Male,1940-12-07,New York,Medicare,2016-03-15
+P100738,Patrick,,Male,1969-11-29,Florida,Private Insurance,2017-03-17
+P100515,Jonathan,Rivera,Male,1960-05-30,Illinois,Private Insurance,2025-03-23
+P100839,Jason,Wright,Male,1998-04-20,Connecticut,Tricare,2025-11-05
+P100633,Dorothy,Thompson,Female,1945-03-23,New York,,2023-04-02
+P100019,Katherine,Price,Female,1956-10-15,North Carolina,Private Insurance,2016-10-16
+P100731,George,Long,Male,1969-03-19,New York,Private Insurance,2018-12-18
+P100372,Gloria,King,Female,1966-03-14,,Private Insurance,2023-01-24
+P100478,Joan,Schmidt,Female,1990-07-02,Pennsylvania,Private Insurance,2023-12-17
+P100432,Rachel,Parker,Female,1993-04-11,New York,Private Insurance,2025-05-22
+P100439,Maria,Torres,Female,1970-05-21,Pennsylvania,Private Insurance,2023-01-21
+P100874,Stephanie,Cooper,Female,1967-04-06,Nebraska,Private Insurance,2020-04-03
+P100604,Megan,Richardson,Female,1980-04-14,Pennsylvania,Medicaid,2019-09-10
+P100958,Lisa,Jackson,Female,1948-07-23,,Medicare,2026-05-21
+P100569,Sofia,Scott,Female,1982-03-03,Massachusetts,Private Insurance,2023-04-16
+P100907,Tyler,Brown,Male,1977-07-13,New York,Private Insurance,2026-04-14
+P100356,Sharon,Hall,Female,1935-12-24,Michigan,Medicare,2021-03-01
+P100804,Thomas,,Male,1953-05-16,New Jersey,Private Insurance,2019-02-12
+P100203,Mia,Thomas,Female,1999-07-26,New York,Medicaid,2026-07-13
+P100893,Gerald,,Male,1988-12-22,New Jersey,Private Insurance,2016-04-16
+P100806,Keith,Long,Male,1977-01-08,Virginia,Private Insurance,
+P100091,Heather,Edwards,,1944-04-22,New Jersey,Medicare,2018-08-08
+P100012,Maria,Watson,Female,1963-01-04,Connecticut,Private Insurance,2019-04-03
+P100789,Debra,Young,Female,1964-01-15,New Jersey,Medicaid,2015-06-20
+P100737,Ethan,Rodriguez,,1964-06-30,New Jersey,Private Insurance,2022-12-28
+P100051,Patricia,Chen,Female,1954-11-23,New Jersey,Medicare,2021-01-30
+P100880,Nicole,Morgan,Female,1947-08-10,New York,Medicare,2018-09-30
+P100965,Emma,Murphy,Female,1953-02-26,Nevada,Medicare,2024-10-16
+P100427,Cynthia,Martinez,Female,1955-12-29,Pennsylvania,Medicare,2021-01-22
+P100640,Joyce,Nguyen,,1970-01-06,Pennsylvania,Self Pay,2021-06-29
+P100647,Joyce,Morgan,Female,1948-04-26,New Jersey,Medicare,2015-08-20
+P100137,Stephanie,Lee,Female,1929-02-20,New Jersey,Medicare,2024-05-03
+P100507,Christine,Hill,Female,2002-12-20,California,Private Insurance,2022-10-20
+P100102,Jennifer,Cruz,Female,,Pennsylvania,Medicare,2023-05-27
+P100783,Martha,O'Brien,Female,1989-04-22,New Jersey,Self Pay,2021-12-08
+P100527,Ruth,Moore,Female,1932-10-19,New York,Medicare,2019-02-17
+P100770,Shirley,Morris,Female,1968-08-28,Rhode Island,Medicaid,2024-02-13
+P100761,,Gonzalez,Male,1948-10-03,New York,Private Insurance,2026-01-02
+P100891,Ryan,Kim,Male,1959-12-23,Pennsylvania,Self Pay,2021-12-18
+P100198,Dorothy,McCarthy,Female,1987-01-02,New York,Private Insurance,2025-02-13
+P100758,Dennis,Taylor,Male,1985-12-21,California,Private Insurance,2024-02-12
+P100684,Linda,Green,,1957-04-03,New York,Medicaid,2024-11-27
+P100894,Anthony,Lopez,Male,1961-11-05,Florida,Private Insurance,2015-10-25
+P100290,Angela,Rodriguez,Female,1981-12-11,Florida,Private Insurance,2025-09-22
+P100449,Jerry,Parker,Male,1967-12-24,Tennessee,Private Insurance,2024-06-28
+P100319,Omar,Anderson,Male,1966-08-15,Illinois,Medicaid,2022-06-01
+P100104,Ruth,Foster,Female,1933-12-22,New York,Medicaid,2025-09-26
+P100445,Judith,Murphy,Female,1994-10-26,Pennsylvania,Private Insurance,2025-05-05
+P100216,Brian,Campbell,Male,1954-04-01,Connecticut,Private Insurance,2016-11-12
+P100244,Emily,Wilson,Female,1948-12-31,,Medicare,2023-09-25
+P100328,Stephen,Parker,Male,1950-06-17,New York,Medicare,2021-10-20
+P100284,Mei,Harris,Female,1970-09-14,North Carolina,Private Insurance,2019-01-24
+P100233,Andrea,Murphy,Female,1943-01-17,Florida,Medicare,2018-08-05
+P100326,Henry,Evans,Male,1948-02-13,New York,Medicaid,2021-03-11
+P100151,Amanda,Lewis,,1979-02-18,Ohio,Private Insurance,2023-07-31
+P100451,Mei,Miller,,1974-09-19,Illinois,Private Insurance,2019-04-04
+P100714,Laura,Diaz,Female,1955-05-04,South Carolina,Private Insurance,2015-10-29
+P100707,,,Female,1996-08-30,Pennsylvania,Medicaid,2025-12-24
+P100568,Kyle,Baker,Male,2001-12-01,Indiana,Private Insurance,2020-02-12
+P100915,Gloria,Mitchell,Female,1958-09-26,New York,Private Insurance,2020-09-22
+P100286,Gregory,James,Male,2000-03-18,New Jersey,Private Insurance,2023-06-23
+P100433,,Chavez,Female,1954-09-15,New York,Medicare,2025-01-10
+P100479,Christina,Walker,Female,1976-10-29,New York,Medicaid,2021-08-10
+P100365,Janet,Sanchez,Female,1965-04-13,Georgia,Private Insurance,2023-01-18
+P100302,Nicholas,Brooks,Male,1952-12-21,New York,Medicare,2023-01-06
+P100376,Samantha,Jones,Female,1978-05-01,Connecticut,,2018-08-09
+P100846,Helen,Carter,Female,1957-12-08,Connecticut,Medicare,2024-02-13
+P100154,Christopher,Sanchez,Male,1961-01-17,Florida,Private Insurance,2025-03-12
+P100380,Timothy,Brooks,Male,1978-04-13,New York,Private Insurance,2017-05-22
+P100144,Emily,Diaz,Female,1948-06-18,Texas,Medicare,2022-12-23
+P100525,Ruth,Hill,Female,1971-05-17,California,Private Insurance,2021-02-08
+P100797,Lauren,Martinez,Female,1978-02-24,New Jersey,Medicaid,2025-02-23
+P100141,John,White,Male,1947-04-17,New York,Private Insurance,
+P100876,Omar,Carter,Male,1944-10-31,Ohio,Medicare,2018-06-08
+P100896,Emily,Alvarez,Female,1960-04-21,New York,Medicare,2025-05-02
+P100670,Julie,Brooks,Female,1962-03-23,Texas,Self Pay,2024-03-07
+P100480,Lisa,Alvarez,Female,1996-09-08,Pennsylvania,Private Insurance,2024-07-20
+P100325,Olivia,Nakamura,Female,1947-08-16,New York,Private Insurance,2018-01-03
+P100039,Walter,Gutierrez,Male,1973-09-30,Massachusetts,Medicare,2016-06-05
+P100592,Jacob,O'Brien,Male,1929-06-13,New York,Medicare,2017-05-28
+P100027,Pamela,Rodriguez,Female,1979-01-18,Missouri,Private Insurance,2023-03-26
+P100715,Omar,O'Brien,Male,1967-05-21,New York,Medicaid,2021-07-26
+P100617,Julie,Cooper,Female,1956-03-30,,Medicare,2022-10-09
+P100252,Kevin,Bailey,Male,1945-01-17,New York,Medicare,2017-12-23
+P100888,Lauren,Gutierrez,Female,1977-04-23,California,Medicaid,2026-11-03
+P100251,Hiroshi,Thomas,Male,1959-10-03,Louisiana,Medicaid,2023-01-07
+P100863,Olivia,Evans,Female,1948-11-08,New Jersey,Medicare,2024-11-19
+P100879,Roger,Watson,Male,1945-02-04,Connecticut,Medicare,2019-08-18
+P100752,Brian,Phillips,Male,1936-08-22,California,Medicare,2015-06-12
+P100811,Dorothy,Robinson,Female,1980-10-19,Florida,Private Insurance,2020-03-01
+P100149,Nicole,Foster,Female,1978-02-01,New York,Self Pay,2023-06-05
+P100730,Mark,Cox,Male,1928-12-11,New York,Medicare,2024-03-06
+P100828,Jonathan,Clark,Male,1959-05-08,California,Medicaid,2017-10-14
+P100502,Kathleen,Turner,Female,1988-06-26,Pennsylvania,Private Insurance,2024-07-10
+P100734,Thomas,Moore,Male,1957-09-07,New Jersey,Medicare,2024-08-01
+P100048,Samantha,Collins,Female,1991-09-15,New Jersey,Private Insurance,2023-09-08
+P100597,Aaliyah,Mitchell,Female,1984-09-21,New Jersey,Self Pay,2024-05-25
+P100611,Michelle,Anderson,Female,1966-07-10,Pennsylvania,Medicaid,2024-06-30
+P100956,Samuel,Rivera,Male,1985-07-12,,Private Insurance,2016-05-24
+P100435,Joyce,Gutierrez,Female,1955-11-19,Connecticut,,2023-03-29
+P100295,Joseph,Richardson,Male,1985-03-19,Connecticut,,2019-01-20
+P100059,Emily,Rivera,Female,1946-02-12,Maryland,Medicare,2025-05-09
+P100147,Ruth,James,Female,1966-04-05,New York,Private Insurance,2019-02-12
+P100013,Tyler,White,Male,1982-03-28,New Jersey,Medicaid,2025-10-07
+P100205,Adam,Ramos,,1932-02-06,,,2024-02-17
+P100606,Gary,Brown,Male,1995-11-16,,Private Insurance,2024-01-01
+P100773,Daniel,Cruz,Male,1963-11-11,Connecticut,Private Insurance,2025-05-30
+P100682,Jeremy,Richardson,Male,1969-09-19,New Jersey,Private Insurance,2025-08-31
+P100678,Jose,Howard,Male,1988-06-17,,Private Insurance,2021-02-09
+P100885,Lisa,Phillips,Female,1983-04-23,New York,Medicaid,2023-05-24
+P100272,Margaret,Thomas,Female,1943-10-13,New York,Medicare,2026-07-19
+P100832,,Lee,Female,1946-07-13,New York,Medicaid,2018-10-27
+P100833,Andrea,McCarthy,Female,1926-12-21,New York,Medicare,2020-07-01
+P100706,Dorothy,Roberts,,1972-04-19,New Jersey,Self Pay,2021-08-28
+P100210,Jason,Perez,Male,1944-09-25,New Jersey,Medicare,2019-08-12
+P100349,Michelle,Schmidt,Female,1947-08-24,Nevada,Medicaid,2018-01-14
+P100185,Martha,Morales,Female,1964-06-04,California,Medicaid,2016-07-21
+P100517,Julie,Gonzalez,Female,2001-09-01,New York,Private Insurance,2025-08-07
+P100113,Helen,Hall,Female,1968-03-15,Vermont,Medicaid,2021-05-06
+P100340,Martha,Miller,Female,1973-03-23,New York,Private Insurance,2021-02-07
+P100094,Tyler,Nelson,,1942-07-25,New Jersey,Medicare,2022-10-05
+P100309,Emma,Long,Female,,Connecticut,Medicare,2025-12-28
+P100026,Mei,White,Female,1986-12-18,New York,Self Pay,2026-03-17
+P100430,Kelly,Edwards,Female,1969-10-31,New York,Private Insurance,2026-06-30
+P100383,James,Baker,Male,1944-04-05,Connecticut,Medicare,2015-09-20
+P100153,Martha,Cox,Female,1977-06-09,Massachusetts,Private Insurance,2018-05-05
+P100124,Timothy,Anderson,Male,1974-02-23,New Jersey,Private Insurance,2024-07-18
+P100583,Jacob,Johnson,Male,1960-04-01,West Virginia,Private Insurance,2024-10-01
+P100130,Joan,Mitchell,Female,1966-09-09,New Jersey,Medicaid,2025-01-05
+P100607,Jacob,Collins,Male,1969-10-23,Pennsylvania,Private Insurance,2025-09-29
+P100831,Arjun,Brooks,Male,1972-03-28,New Jersey,Medicaid,2026-03-13
+P100163,Kenneth,Robinson,Male,1965-01-24,New York,Private Insurance,2024-07-23
+P100076,Jennifer,,Female,1940-09-30,Massachusetts,Medicare,2022-10-16
+P100923,Megan,Miller,Female,1939-08-15,New Jersey,Medicare,2020-05-02
+P100093,Kelly,Nakamura,Female,1979-12-17,California,Private Insurance,2026-03-18
+P100886,Megan,Green,Female,1953-03-12,New York,Medicare,2023-01-14
+P100099,Hiroshi,Davis,Male,1979-08-21,New Hampshire,Medicaid,2018-12-07
+P100719,Jacqueline,Singh,Female,1988-09-15,Massachusetts,Private Insurance,2022-04-16
+P100261,Kathleen,Hernandez,Female,1975-04-12,New Mexico,Private Insurance,2021-11-18
+P100362,Christina,Collins,Female,1991-10-26,New Jersey,Medicaid,2022-05-29
+P100291,Judith,Richardson,Female,1974-04-08,Delaware,Medicaid,2015-02-25
+P100043,Patricia,Rivera,Female,1996-04-16,New Jersey,Private Insurance,2026-08-07
+P100588,Elizabeth,Patel,,1973-02-22,New Jersey,Medicaid,2019-02-20
+P100009,Anna,Flores,Female,1993-04-01,New Jersey,Medicaid,2025-10-16
+P100669,Hannah,,Female,1981-09-14,Pennsylvania,Private Insurance,2026-09-30
+P100802,Adam,Anderson,Male,1946-02-21,New Jersey,Medicare,2025-10-23
+P100532,Edward,Alvarez,Male,1993-08-14,New York,Private Insurance,2025-07-13
+P100065,Aaliyah,Sullivan,Female,,New York,,2025-09-27
+P100457,Tyler,Rodriguez,Male,,Pennsylvania,Private Insurance,2025-11-16
+P100135,Hiroshi,,Male,1948-02-27,New York,Tricare,2017-06-30
+P100131,Nathan,,Male,1970-01-31,Connecticut,Medicare,2024-09-21
+P100910,Richard,Howard,Male,1952-05-16,Florida,Medicare,2022-06-15
+P100031,Diane,Gray,Female,1975-07-20,New Jersey,Private Insurance,2023-07-29
+P100373,Betty,Garcia,Female,1979-10-03,Massachusetts,Medicare,2026-06-22
+P100049,Christian,Morgan,Male,1929-08-30,Pennsylvania,Medicare,2018-05-03
+P100493,Judith,Evans,Female,1980-02-11,Massachusetts,Medicaid,2020-06-20
+P100015,Cynthia,Kowalski,Female,1979-12-23,New York,Private Insurance,2023-10-31
+P100777,Cheryl,Scott,Female,1952-06-04,Connecticut,Medicare,2023-10-30
+P100796,Heather,Brown,Female,1964-02-02,New York,Self Pay,2022-07-04
+P100127,Joan,Phillips,Female,1961-06-11,New Jersey,Medicaid,2022-05-04
+P100347,Luis,Gonzalez,Male,1964-05-11,New Jersey,Medicaid,2023-08-04
+P100754,Virginia,Nguyen,Female,1957-06-28,New York,Private Insurance,2026-11-18
+P100635,Omar,Nelson,Male,1932-08-22,Connecticut,Medicare,2023-03-10
+P100500,Lauren,White,Female,1931-04-30,Connecticut,,2025-04-30
+P100815,Jacob,Roberts,Male,1955-07-03,New York,Private Insurance,2017-04-05
+P100236,Rebecca,Gomez,Female,1954-07-09,New Jersey,Medicaid,2026-03-31
+P100264,Harold,Lee,Male,1992-02-26,New Jersey,Medicare,2025-08-07
+P100107,Emily,Roberts,,1990-04-12,Texas,Private Insurance,2026-10-16
+P100720,Ethan,Lopez,Male,1968-12-10,Oregon,Private Insurance,2021-10-29
+P100516,David,Wilson,Male,1994-07-13,Pennsylvania,Medicaid,2020-02-27
+P100699,Carol,Perez,Female,1943-12-08,Florida,Medicare,2025-03-01
+P100835,Brian,Hill,Male,1956-12-07,Massachusetts,Medicare,2024-01-05
+P100778,Hannah,Flores,Female,1979-11-02,Massachusetts,Medicaid,
+P100600,Margaret,Gray,Female,1926-12-16,New Jersey,Private Insurance,2017-04-29
+P100483,Peter,Castillo,Male,1966-09-09,New York,Private Insurance,2018-03-25
+P100366,Jennifer,Mendoza,Female,1980-12-10,New York,Private Insurance,2021-03-09
+P100911,Rebecca,Nakamura,Female,1965-07-08,New York,Private Insurance,2022-01-02
+P100962,Ryan,Cruz,Male,1988-07-04,Pennsylvania,Private Insurance,2017-08-12
+P100691,Melissa,Gray,Female,1935-07-11,Connecticut,Medicare,2023-08-17
+P100399,Gerald,Evans,Male,1948-10-09,New York,Medicare,2019-10-07
+P100232,Alexander,Diaz,Male,1950-08-15,Delaware,Medicare,2025-04-29
+P100496,Ava,Miller,,1987-01-08,,Medicaid,2021-04-08
+P100177,Victoria,O'Brien,Female,1992-03-25,New Jersey,Medicaid,2025-01-02
+P100912,Brian,Wilson,Male,1977-10-09,New York,Private Insurance,2025-11-27
+P100476,Sandra,McCarthy,Female,1996-09-12,Wisconsin,Medicaid,2022-08-20
+P100171,Malik,McCarthy,Male,1944-10-31,Massachusetts,Medicare,2019-04-08
+P100688,Sharon,Collins,,1981-09-19,Massachusetts,Self Pay,2024-09-18
+P100415,Joyce,Watson,Female,1988-06-01,Massachusetts,Self Pay,2019-12-12
+P100723,Fatima,Rivera,Female,1951-03-25,New Jersey,Medicaid,2018-04-08
+P100421,Eric,King,Male,2000-05-21,,Private Insurance,2026-03-21
+P100115,Donald,Wilson,,1947-10-21,Pennsylvania,Medicare,2026-06-17
+P100073,Jack,Chavez,Male,2000-03-07,North Carolina,Private Insurance,2024-11-19
+P100417,Keith,Collins,,1982-07-12,New York,Tricare,2019-07-16
+P100062,Kimberly,Baker,Female,1991-11-11,New York,Private Insurance,2025-01-29
+P100041,Jerry,Reyes,Male,1993-04-02,New Jersey,Medicaid,2019-01-26
+P100855,Nancy,Jones,Female,1987-12-10,New Jersey,Medicaid,2019-06-04
+P100165,Melissa,Lopez,Female,1992-05-06,New York,Medicaid,2022-04-26
+P100696,Judith,Torres,Female,1949-05-22,Pennsylvania,Tricare,2023-11-15
+P100494,Edward,Martin,Male,1983-06-21,Pennsylvania,Medicaid,2016-11-07
+P100872,Steven,,Male,1944-04-15,Pennsylvania,Medicare,2015-03-18
+P100667,Andrea,Jones,Female,1956-05-29,California,Medicare,2025-12-28
+P100920,Martha,Gutierrez,Female,1990-06-24,Pennsylvania,Medicaid,2022-04-17
+P100913,Sandra,Young,Female,1935-06-05,New York,Medicare,2019-07-05
+P100629,Michelle,Watson,Female,1961-09-30,New Jersey,Medicaid,2024-06-20
+P100954,Richard,,,2003-05-08,Pennsylvania,Medicaid,2024-09-08
+P100046,Maria,Walker,Female,1963-02-27,Pennsylvania,Private Insurance,
+P100077,Nicole,Hernandez,Female,1997-12-09,New York,Self Pay,2018-10-29
+P100327,Lisa,King,Female,1987-02-23,Pennsylvania,Medicaid,2019-04-03
+P100079,Ava,Sanders,Female,1954-03-12,Massachusetts,Medicare,2025-06-27
+P100864,Michelle,Clark,Female,1945-12-09,Texas,Medicaid,2023-06-09
+P100616,Jennifer,Mendoza,Female,2002-01-20,Kansas,Medicaid,2020-04-02
+P100234,Joseph,,Male,,Pennsylvania,Private Insurance,2022-08-13
+P100204,Jacob,Lee,Male,1972-10-27,New York,,2018-12-24
+P100299,Melissa,Diaz,Female,1950-10-19,Rhode Island,Medicare,2024-12-15
+P100818,Patrick,Chavez,Male,1984-06-20,New York,Private Insurance,2018-09-30
+P100710,Olivia,Martinez,Female,1956-07-13,Pennsylvania,Medicare,2025-03-09
+P100509,Ethan,Taylor,Male,1991-07-04,Virginia,Private Insurance,2017-10-28
+P100305,Brenda,Kowalski,Female,1983-09-22,Connecticut,Medicaid,2016-01-22
+P100918,Barbara,Reed,Female,1969-07-22,California,Private Insurance,2025-08-05
+P100553,Jason,Morales,Male,1980-10-29,New York,Private Insurance,2021-05-20
+P100895,Amy,Kim,Female,1970-03-15,New Jersey,Private Insurance,2022-01-02
+P100776,Margaret,Nguyen,Female,1961-04-01,Idaho,Private Insurance,2024-07-07
+P100837,Adam,King,Male,1941-12-15,,Medicare,2025-06-08
+P100785,Kevin,Reed,Male,1953-01-16,Michigan,Medicare,2022-11-08
+P100162,David,Parker,,1994-04-27,Pennsylvania,Medicaid,2023-05-30
+P100358,Brian,Patel,Male,1964-06-08,,Self Pay,2024-11-19
+P100123,Christopher,Hernandez,Male,1954-11-23,New York,Private Insurance,2017-07-06
+P100700,Aaliyah,,Female,1963-07-20,Connecticut,Self Pay,2021-06-02
+P100654,Ashley,Carter,Female,1987-07-08,Arizona,Private Insurance,2025-03-14
+P100579,Terry,Scott,Male,1973-05-28,New York,Medicaid,2021-06-25
+P100693,Catherine,Peterson,Female,1972-12-09,New York,Tricare,2020-09-27
+P100613,Linda,Brooks,Female,1936-09-11,New Jersey,Private Insurance,2021-10-18
+P100303,Sofia,,Female,1933-03-31,New York,Medicare,2019-01-29
+P100364,Mark,Morgan,Male,1981-12-06,Georgia,Self Pay,2023-11-27
+P100360,Brian,Nelson,Male,1992-05-25,Virginia,Private Insurance,2025-07-03
+P100331,Sofia,Mendoza,Female,1986-08-02,New York,Private Insurance,2018-11-09
+P100526,Ethan,Chen,Male,1994-10-09,New York,Self Pay,2025-01-02
+P100564,Donald,Cook,Male,1979-10-28,New York,Self Pay,2016-12-24
+P100961,Helen,Adams,Female,1941-08-26,Massachusetts,Medicare,2023-05-25
+P100195,Melissa,Lee,Female,1975-03-09,New York,Private Insurance,2017-02-07
+P100810,Lauren,Lee,Female,1967-10-26,Connecticut,Private Insurance,2026-11-02
+P100620,Miguel,Singh,Male,1991-09-13,New Jersey,Medicare,2018-03-11
+P100287,Frank,Cooper,,1987-08-02,North Carolina,Private Insurance,2022-12-22
+P100465,Betty,Cruz,Female,1969-06-25,New York,Medicaid,2021-08-28
+P100269,Mary,Gomez,Female,1947-04-30,Pennsylvania,,2017-08-26
+P100202,Sandra,Bailey,Female,1975-03-01,Delaware,Private Insurance,2016-06-13
+P100489,Virginia,Kim,Female,1976-07-24,Maryland,Private Insurance,2021-03-01
+P100369,Margaret,Cooper,Female,1967-07-02,New York,Self Pay,2024-04-09
+P100212,Anna,Gutierrez,Female,1951-07-14,Maine,Medicare,2026-06-15
+P100487,Donna,Sanchez,Female,1951-09-03,Florida,Medicare,2024-08-16
+P100739,Timothy,Jackson,Male,1992-03-23,Texas,Private Insurance,2021-06-14
+P100877,Dorothy,Cook,Female,1955-03-08,Connecticut,Medicaid,2017-02-22
+P100220,Virginia,Lewis,Female,1934-11-23,New Jersey,Medicare,2022-02-13
+P100653,Heather,Sullivan,Female,1983-08-15,New York,Medicaid,2019-07-04
+P100193,Michelle,Smith,Female,1998-05-01,Michigan,Private Insurance,2025-10-11
+P100385,Roger,Campbell,Male,1983-06-03,New Hampshire,Private Insurance,2021-07-27
+P100224,David,Turner,Male,1978-10-29,Pennsylvania,Private Insurance,2018-04-17
+P100658,Edward,Hill,Male,1941-09-16,Maryland,,2021-09-14
+P100713,Kevin,Williams,Male,1941-02-16,New York,Medicare,2024-01-30
+P100948,Daniel,Collins,Male,1969-12-09,Texas,,2025-04-06
+P100316,Tyler,James,Male,1987-09-20,California,Self Pay,2020-11-26
+P100111,Omar,Collins,Male,1957-06-02,New York,Medicare,2026-09-22
+P100260,Amy,Lopez,Female,1962-01-25,Connecticut,Medicaid,2018-02-10
+P100101,Janet,Williams,Female,1945-08-31,New York,Medicare,2015-07-17
+P100740,Andre,Chavez,,1995-05-26,Georgia,Private Insurance,2022-07-31
+P100668,Heather,Miller,Female,1977-07-11,New Jersey,Private Insurance,2024-10-10
+P100648,Scott,Hernandez,Male,1957-03-22,Oregon,Medicare,2022-09-30
+P100001,Michelle,Robinson,Female,1992-07-19,New Jersey,Tricare,2024-03-25
+P100176,Helen,Parker,Female,1956-07-02,Maryland,Medicaid,2022-12-03
+P100425,Lauren,Rodriguez,Female,1987-11-08,,Private Insurance,2019-02-13
+P100862,George,Schmidt,,1975-07-06,Connecticut,Private Insurance,2022-09-15
+P100809,Debra,White,Female,1946-08-26,New York,Medicare,2017-11-04
+P100454,Luis,Ross,Male,1956-01-18,Pennsylvania,Medicare,2022-09-19
+P100294,Jeffrey,Hill,Male,2001-12-09,New Hampshire,Self Pay,2025-05-27
+P100671,Jonathan,Stewart,Male,1946-03-01,Pennsylvania,Medicaid,2020-05-14
+P100520,Ethan,,Male,2001-06-19,New York,Private Insurance,2026-05-29
+P100808,Judith,Rivera,Female,1983-01-03,Massachusetts,Self Pay,2020-09-25
+P100301,Terry,Cooper,Male,2005-11-14,New York,,2024-01-26
+P100324,Rachel,Parker,Female,1999-09-24,New York,Self Pay,2019-12-26
+P100471,Helen,Hill,Female,1957-08-17,Ohio,Medicare,2024-05-20
+P100129,Keith,Cook,Male,,New York,Medicaid,2023-09-07
+P100937,Evelyn,Thompson,Female,1995-05-29,New Jersey,Private Insurance,2025-11-09
+P100459,Samuel,Clark,Male,1983-07-25,Georgia,,2023-05-19
+P100255,Ethan,Cooper,Male,1953-06-03,New Jersey,Medicaid,2026-10-15
+P100021,Kelly,Walker,Female,2001-01-14,Massachusetts,Medicaid,2022-09-09
+P100883,Nicole,Hall,Female,1952-12-19,Wisconsin,Private Insurance,2026-06-26
+P100589,Jason,Price,Male,1946-06-10,Pennsylvania,Private Insurance,2022-10-08
+P100595,Julie,Williams,Female,1944-09-30,New York,Medicare,2024-06-30
+P100725,Ximena,Wright,Female,1988-08-21,New Jersey,Medicaid,2022-10-02
+P100257,Kimberly,Kowalski,Female,1984-11-14,California,Medicaid,2023-04-28
+P100904,Daniel,Foster,Male,1939-09-08,Pennsylvania,Medicare,2022-05-11
+P100822,Susan,Green,Female,1937-12-26,New York,Medicare,2017-01-08
+P100207,Thomas,Green,Male,1987-08-29,New York,Medicaid,2016-05-30
+P100812,Dorothy,Hill,Female,1948-01-13,Pennsylvania,Medicare,2024-02-07
+P100643,Terry,Clark,Male,1951-04-01,New York,Medicare,2024-02-26
+P100078,Omar,,Male,1959-06-25,Texas,Medicare,2025-11-14
+P100673,Nathan,Thompson,Male,1943-10-13,California,Private Insurance,2021-02-04
+P100011,Helen,Morales,Female,1974-12-17,Pennsylvania,Private Insurance,2023-02-01
+P100755,Melissa,Wilson,Female,1942-11-23,Indiana,Medicare,2019-04-05
+P100397,Andrew,Okafor,Male,1956-10-21,New Jersey,Medicare,2023-04-28
+P100787,Gary,Cooper,Male,1948-10-13,Washington,Self Pay,2020-02-04
+P100355,Sandra,Murphy,Female,1956-11-03,Connecticut,Medicare,2022-05-21
+P100112,Diego,Morris,Male,1965-03-07,New York,Medicaid,2024-11-26
+P100875,Brandon,Wang,,1956-02-28,New York,Medicare,2026-07-11
+P100853,Melissa,Gonzalez,Female,1994-08-23,New Mexico,Private Insurance,2025-10-20
+P100350,Mary,Smith,Female,1984-06-21,Massachusetts,Private Insurance,2024-04-12
+P100663,Cynthia,Bennett,Female,1995-07-03,Rhode Island,Private Insurance,2023-08-16
+P100400,,Collins,Male,1996-03-24,Pennsylvania,Self Pay,2022-08-13
+P100242,Judith,Cooper,Female,1998-10-20,New Jersey,Medicaid,2023-06-03
+P100306,Kelly,Bailey,,1944-08-02,Massachusetts,Medicare,2019-10-11
+P100263,Patrick,Cruz,Male,1994-01-05,Pennsylvania,,2017-05-07
+P100504,Evelyn,Collins,Female,1956-11-10,New Jersey,Medicaid,2024-03-02
+P100249,Richard,Perez,Male,1967-03-08,New York,Private Insurance,2022-01-19
+P100599,Frank,Reed,Male,1948-12-04,New York,Medicare,2023-09-01
+P100054,Brandon,Long,Male,1952-12-26,Connecticut,Medicare,2023-04-19
+P100645,Douglas,Phillips,Male,1947-07-17,New York,,2025-06-30
+P100639,Jonathan,Taylor,Male,1942-04-18,Maryland,Medicare,2019-03-04
+P100037,Stephanie,Castillo,Female,1941-05-23,Ohio,Medicare,
+P100409,Kyle,Hughes,Male,1931-08-03,New Jersey,Medicare,2017-11-23
+P100323,Samantha,Miller,Female,1959-05-01,Virginia,Private Insurance,2023-07-13
+P100922,Justin,Ortiz,Male,1985-05-25,,Self Pay,2021-10-16
+P100614,Nicole,Hernandez,Female,1948-09-20,New York,Medicare,2024-08-08
+P100047,,Anderson,Male,1946-05-28,Pennsylvania,Medicare,2022-04-07
+P100351,Judith,Okafor,Female,1991-02-25,New Jersey,Private Insurance,
+P100817,Walter,Walker,Male,1964-01-15,Michigan,Medicare,2017-04-25
+P100757,Hiroshi,Phillips,Male,1994-09-02,Virginia,Private Insurance,2021-10-23
+P100844,Hannah,Williams,Female,1938-08-01,New York,Medicaid,2018-05-25
+P100125,Andre,Brown,Male,1989-01-10,New York,Private Insurance,2024-12-15
+P100280,Joyce,Chen,Female,1952-06-15,Montana,Medicare,2018-04-21
+P100697,Mia,Peterson,,1998-01-08,Connecticut,Private Insurance,
+P100501,Alexander,Cook,Male,1972-12-12,New York,Medicaid,2017-02-17
+P100087,Carol,Thomas,Female,1983-09-26,New Jersey,Private Insurance,2024-12-15
+P100271,Andre,Smith,Male,1990-05-19,Connecticut,Medicaid,2024-02-06
+P100159,Edward,Reyes,Male,1959-10-25,New Jersey,Medicare,2026-10-08
+P100951,Walter,Wright,Male,1938-12-14,New Jersey,Medicaid,2023-12-16
+P100692,Catherine,Ross,Female,1980-07-05,Massachusetts,Private Insurance,2023-12-16
+P100025,Wei,Morales,Male,1985-08-22,Massachusetts,Medicaid,2018-02-12
+P100178,Linda,Singh,Female,1936-12-13,Georgia,Medicare,2022-08-19
+P100623,Larry,Chavez,Male,1982-09-25,Illinois,Private Insurance,2016-03-21
+P100902,Anna,Rogers,Female,1971-11-15,Florida,Private Insurance,2021-11-20
+P100313,Robert,Gomez,Male,1971-05-22,,Private Insurance,2020-09-23
+P100550,Gary,Long,Male,1961-05-05,Virginia,Private Insurance,2025-01-21
+P100167,Maria,,Female,1983-02-08,Connecticut,Private Insurance,2018-03-14
+P100398,Amanda,Scott,Female,1991-07-15,California,Medicaid,2020-11-06
+P100382,Kenneth,Walker,Male,1967-05-24,Massachusetts,Private Insurance,
+P100368,Terry,Long,Male,1932-11-30,Florida,Medicare,2018-11-08
+P100407,Dorothy,Thomas,Female,1962-05-24,Pennsylvania,Tricare,2015-03-02
+P100057,Zachary,Hill,Male,1948-05-12,New York,Medicare,2024-06-23
+P100334,Kenneth,Cox,Male,1939-01-10,New York,Medicare,2025-11-14
+P100799,Emma,Allen,Female,1968-12-25,New Jersey,Private Insurance,2022-04-15
+P100095,Justin,Brooks,Male,1952-08-02,New York,Private Insurance,2022-04-21
+P100868,Jonathan,Ramos,Male,1988-08-07,Massachusetts,Medicaid,2021-12-02
+P100790,Harold,Sullivan,Male,1995-08-12,Minnesota,Tricare,2024-02-13
+P100332,Shirley,Moore,Female,1989-06-23,Ohio,Private Insurance,
+P100265,Gloria,Watson,Female,1952-02-16,,Medicare,2023-08-22
+P100587,,Ortiz,Female,1960-07-23,Washington D.C.,Private Insurance,2022-05-30
+P100248,Terry,Turner,Male,1962-06-06,Delaware,Private Insurance,2025-12-21
+P100774,Judith,Murphy,Female,1951-01-13,,Medicare,2016-04-01
+P100042,Steven,,Male,2000-02-22,Georgia,Medicaid,2025-05-06
+P100183,Evelyn,Ramirez,Female,1964-08-16,Nevada,Self Pay,2023-06-06
+P100034,Elizabeth,King,Female,1955-04-29,,Private Insurance,2024-04-02
+P100105,Patricia,Haddad,Female,1953-03-18,Ohio,Medicaid,2022-12-03
+P100481,Michelle,Cooper,Female,1988-08-11,New York,Private Insurance,2025-01-01
+P100064,Daniel,Harris,Male,1948-09-27,New Jersey,Medicare,2018-02-23
+P100228,Gary,Garcia,Male,2006-12-16,North Carolina,Medicaid,2025-02-26
+P100644,Betty,Wilson,,1975-04-20,Delaware,Medicaid,2015-03-10
+P100188,Rebecca,Williams,Female,1987-07-25,Pennsylvania,Private Insurance,2026-06-02
+P100936,Peter,Martin,Male,1993-01-15,Ohio,Private Insurance,2025-08-31
+P100096,Dennis,Wood,Male,1952-08-27,,Medicare,2025-06-08
+P100622,Eric,Stewart,Male,1997-10-10,New Jersey,Medicaid,2022-09-07
+P100152,Fatima,Gray,Female,1999-03-17,New Jersey,,2023-03-18
+P100492,Susan,Myers,Female,1935-05-15,Maryland,Medicare,2023-10-18
+P100610,Hiroshi,Wilson,Male,1987-03-22,Connecticut,Medicaid,2021-02-08
+P100780,Patrick,Anderson,Male,1992-02-16,Maryland,Private Insurance,2019-08-21
+P100636,Ethan,Mendoza,Male,1935-04-09,,Medicare,
+P100184,Mark,Stewart,Male,1984-11-02,Massachusetts,Private Insurance,
+P100598,Kelly,,Female,1992-11-25,California,Medicaid,2017-05-29
+P100406,Kimberly,,Female,1966-07-27,Rhode Island,Private Insurance,
+P100007,Kyle,Ward,Male,1978-07-31,New Jersey,Private Insurance,2025-11-12
+P100849,Arjun,,Male,1985-09-26,South Dakota,Private Insurance,2022-04-20
+P100045,Martha,Turner,,1933-06-22,Massachusetts,Tricare,2021-06-19
+P100394,Heather,Young,Female,1964-12-19,,Medicaid,2026-05-04
+P100247,,Price,Male,1962-03-15,Illinois,Private Insurance,2023-06-07
+P100191,Karen,Lewis,Female,1939-03-22,Pennsylvania,Medicare,2020-03-28
+P100237,Sandra,Morales,Female,1937-12-06,Florida,Medicare,
+P100704,Jeffrey,Castillo,Male,1980-02-18,Massachusetts,Medicare,2025-07-16
+P100651,Pamela,Kim,Female,1957-09-08,New Jersey,Medicaid,
+P100074,Andrea,Cook,Female,1979-03-04,Pennsylvania,Self Pay,2024-02-06
+P100028,Kelly,Foster,Female,1960-04-20,New York,Private Insurance,2020-12-17
+P100539,Ava,Davis,Female,1933-03-27,Colorado,Private Insurance,2024-10-22
+P100843,Joan,Ramos,Female,1978-01-17,New York,Private Insurance,2023-06-30
+P100750,Joshua,Hall,,1944-07-13,Colorado,Medicare,2019-08-13
+P100722,Miguel,Cruz,Male,1999-01-03,Florida,Self Pay,2025-11-30
+P100718,William,Nelson,Male,1980-07-22,Texas,Medicaid,2018-04-12
+P100909,Debra,Moore,Female,2001-04-18,South Carolina,Self Pay,2019-06-30
+P100513,Jeremy,McCarthy,Male,1959-10-03,New York,,2026-03-04
+P100238,Pamela,Kowalski,Female,1941-09-20,,Private Insurance,2017-01-11
+P100256,Steven,Kelly,Male,1958-02-21,New York,Private Insurance,2016-04-30
+P100374,Eric,Mendoza,Male,1993-01-06,,Medicaid,2017-03-04
+P100870,Carol,Young,Female,1964-08-20,New York,Private Insurance,2020-11-14
+P100602,Anna,Taylor,Female,1976-11-11,New York,Medicaid,2023-11-05
+P100036,Shirley,Murphy,Female,1982-03-13,Maryland,Private Insurance,2026-10-15
+P100854,Judith,Green,Female,1995-10-19,Ohio,Private Insurance,2025-11-03
+P100317,Matthew,,Male,1934-10-24,New York,Private Insurance,2015-01-21
+P100552,Henry,Patel,Male,1943-08-03,New York,Medicare,2024-11-18
+P100160,Barbara,Anderson,Female,1944-05-29,Maryland,Medicare,2017-07-01
+P100475,Terry,Carter,Male,1998-02-05,Florida,,2023-11-12
+P100952,Joyce,Richardson,Female,1934-08-26,,Medicare,2017-07-21
+P100485,Michael,Rodriguez,Male,1964-04-29,Texas,Medicaid,2024-03-09
+P100531,Jacob,Nguyen,Male,1948-09-07,Florida,Medicare,2019-02-05
+P100166,Robert,Thompson,Male,1947-12-05,New York,,2024-07-11
+P100066,James,Morris,Male,1952-10-07,Pennsylvania,Medicare,2020-08-28
+P100359,Debra,Singh,Female,1970-02-19,New Jersey,Private Insurance,2016-02-18
+P100472,Patricia,Castillo,Female,1996-07-19,Florida,Self Pay,2017-12-17
+P100213,Carolyn,Martinez,Female,,Pennsylvania,Private Insurance,2016-10-29
+P100716,Sarah,Brown,Female,1950-12-12,Florida,,2019-09-09
+P100661,Matthew,Phillips,Male,1993-08-04,New Jersey,Private Insurance,2025-08-17
+P100117,Dennis,Patel,Male,1952-11-25,Massachusetts,Medicare,2020-02-20
+P100083,Anthony,,Male,1994-11-07,Florida,Private Insurance,2021-01-31
+P100751,Amy,Wang,Female,1973-07-31,Pennsylvania,Private Insurance,2025-10-31
+P100352,Catherine,Nguyen,Female,1950-07-01,Massachusetts,Medicare,2023-07-29
+P100343,Stephanie,Green,Female,1999-02-22,,Medicaid,2022-12-26
+P100931,Patrick,Gonzalez,Male,1939-12-15,New York,Medicare,2018-05-09
+P100694,,Patel,Male,1960-05-21,New Hampshire,Private Insurance,2024-06-03
+P100289,Cynthia,Lee,Female,1946-04-18,New Jersey,Medicaid,2016-05-08
+P100058,Barbara,Davis,,1970-03-09,Pennsylvania,Private Insurance,2020-06-04
+P100484,Douglas,Martinez,Male,1940-09-19,Georgia,Medicare,2022-08-30
+P100524,Donna,James,Female,1935-11-11,New York,Medicare,2019-02-21
+P100711,Jennifer,Bennett,Female,1980-07-13,New York,Private Insurance,2026-08-11
+P100957,Nicholas,,Male,1964-03-03,North Carolina,Private Insurance,2024-02-12
+P100215,Gregory,Ramirez,Male,1971-03-29,New York,Medicare,2024-04-16
+P100122,Julie,Wood,Female,1967-05-25,New York,Private Insurance,2021-03-25
+P100676,Justin,Garcia,Male,1935-04-01,Pennsylvania,Medicare,2026-08-26
+P100304,Shirley,Foster,Female,1970-05-25,California,Private Insurance,2026-04-05
+P100741,Gary,Murphy,Male,2005-04-09,Ohio,Private Insurance,2026-02-13
+P100897,Christine,Foster,Female,1991-05-30,Ohio,Medicaid,2019-02-15
+P100530,Pamela,James,Female,1988-10-26,Connecticut,Private Insurance,2023-08-31
+P100847,Stephen,Smith,Male,1936-06-23,Washington D.C.,Private Insurance,2026-04-03
+P100169,Stephanie,Sullivan,Female,1969-07-02,Oklahoma,Medicaid,2021-06-24
+P100938,Mary,Okafor,Female,1958-07-22,Connecticut,Private Insurance,2021-08-17
+P100536,Joshua,Turner,Male,1990-02-24,California,Medicaid,2023-03-22
+P100827,Susan,Ramos,Female,1980-01-15,Pennsylvania,Medicaid,2019-08-30
+P100535,Sharon,Kim,Female,1956-04-28,Connecticut,Medicare,2024-08-03
+P100209,Ruth,Gutierrez,Female,1978-12-13,New Jersey,Self Pay,2026-09-22
+P100174,Christina,Nakamura,Female,1989-01-27,Ohio,Medicaid,2026-07-30
+P100420,Barbara,,Female,1973-04-28,Pennsylvania,Medicaid,2021-12-09
+P100120,Heather,Sanders,Female,1947-04-27,New York,Private Insurance,2019-03-10
+P100580,Donna,Sanchez,Female,1996-01-03,New Jersey,Private Insurance,2025-11-14
+P100126,Christopher,Bailey,Male,1955-08-17,New York,Private Insurance,2024-03-13
+P100807,Pamela,Watson,Female,1973-04-15,New York,Private Insurance,2024-04-18
+P100297,Barbara,Stewart,Female,1991-09-01,New York,Private Insurance,2020-01-20
+P100437,Donald,Ramos,Male,1987-01-19,New Jersey,Private Insurance,2017-09-29
+P100243,Janet,Peterson,Female,1997-04-17,New York,Private Insurance,2025-08-09
+P100624,,Moore,Male,1947-04-22,New Jersey,Medicare,2024-09-08
+P100318,Rachel,Sanchez,Female,1947-11-11,New York,Medicare,2025-02-02
+P100946,James,Miller,Male,1994-11-14,Virginia,Private Insurance,2026-10-11
+P100312,Pamela,Kelly,Female,1962-06-01,Connecticut,Private Insurance,2024-03-21
+P100627,Kevin,Hernandez,Male,1966-08-31,New York,Private Insurance,2022-05-12
+P100701,Thomas,Cruz,Male,1990-09-22,New York,,2024-06-22
+P100590,Keith,Nguyen,Male,1948-09-20,Florida,Medicare,2020-06-04
+P100192,Angela,Morgan,Female,1968-07-01,New York,Medicaid,2024-08-31
+P100709,Terry,Patel,Male,1984-07-29,Maryland,Medicaid,2018-03-23
+P100746,Evelyn,Brown,Female,1946-05-29,,Medicare,2024-09-01
+P100563,Keith,Sanders,Male,1986-05-11,New Jersey,Private Insurance,2025-05-18
+P100218,Jessica,Phillips,Female,1955-08-21,Oregon,,2022-10-18
+P100950,Malik,Allen,Male,,New Jersey,Private Insurance,2025-01-01
+P100921,,Campbell,,1946-07-15,Massachusetts,Medicare,2023-04-26
+P100275,Anthony,Brown,Male,1994-08-21,Florida,Self Pay,2025-02-24
+P100856,Angela,Kowalski,Female,1959-12-07,,Medicaid,2023-01-16
+P100679,Amy,Lewis,Female,1991-07-18,Connecticut,Medicaid,2023-11-05
+P100088,Patricia,Turner,Female,1988-05-24,Nebraska,Private Insurance,2021-05-21
+P100070,Joseph,Parker,Male,1986-09-06,Texas,Private Insurance,2025-08-29
+P100942,Sarah,Kowalski,Female,1994-09-02,Texas,Tricare,2024-06-02
+P100140,Anthony,Edwards,Male,1969-04-02,Rhode Island,Medicaid,2025-11-22
+P100949,Edward,Johnson,Male,1945-07-18,Florida,Medicare,2026-02-01
+P100311,Aaliyah,,Female,1945-08-07,Maryland,Private Insurance,2024-09-17
+P100245,Emma,Nelson,Female,1963-04-08,North Carolina,Private Insurance,2018-08-09
+P100859,Matthew,Wang,Male,1945-12-06,New Jersey,Medicare,2024-06-12
+P100179,Lauren,Turner,Female,1953-08-19,Hawaii,Medicare,2021-07-04
+P100685,Megan,Campbell,Female,1944-09-13,Connecticut,Medicaid,2025-10-19
+P100401,Carol,Collins,Female,1966-12-03,California,Medicaid,2025-09-27
+P100851,Christina,Turner,Female,1943-11-17,Vermont,Medicare,2024-10-05
+P100044,Gloria,Anderson,Female,1957-08-02,Pennsylvania,Medicare,2026-06-02
+P100852,Tyler,Cox,Male,1994-12-14,Pennsylvania,Private Insurance,2023-07-06
+P100422,Carlos,Hughes,Male,1997-02-26,Texas,Private Insurance,2017-11-24
+P100092,Harold,Nakamura,Male,1985-09-19,,Medicaid,
+P100708,Megan,Brooks,,1951-09-11,Illinois,Private Insurance,2024-05-06
+P100724,Paul,Wang,Male,1949-12-06,Georgia,Medicare,2021-12-16
+P100110,Arjun,Torres,Male,1957-08-03,New York,Medicare,2026-09-20
+P100793,Priya,Bailey,Female,1945-11-02,Mississippi,Medicare,2026-06-08
+P100641,Emily,Clark,Female,1956-06-19,California,Medicare,2024-05-22
+P100889,Ruth,Gomez,Female,1952-05-20,California,Medicare,2023-08-12
+P100133,Hiroshi,Murphy,Male,1951-07-30,Delaware,Medicare,2023-12-18
+P100686,Kimberly,Anderson,Female,1958-06-30,Texas,Medicare,2025-01-22
+P100955,Justin,Wang,Male,1985-03-08,Pennsylvania,Private Insurance,2024-05-31
+P100625,Mei,Sullivan,Female,1938-03-16,Ohio,Medicaid,2022-10-25
+P100549,Ruth,Lewis,Female,1926-12-23,New York,Medicare,2016-02-06
+P100155,Peter,Clark,Male,1952-07-12,California,Medicare,2023-01-08
+P100342,Diane,Sanders,,1992-12-31,,Private Insurance,2024-02-21
+P100543,Ronald,Patel,Male,1988-07-05,New York,Medicaid,2019-12-07
+P100389,Matthew,Patel,Male,1990-03-22,New York,Private Insurance,2023-02-26
+P100584,Andrew,Foster,Male,1958-05-05,,Self Pay,2018-06-20
+P100836,Joshua,Foster,Male,1980-06-25,Pennsylvania,Private Insurance,2020-04-03
+P100447,Gary,Long,Male,1977-04-29,Alabama,Medicaid,2019-03-23
+P100786,Frank,White,,1975-06-12,New York,,2025-03-17
+P100555,Rebecca,Gray,Female,1998-11-19,,Private Insurance,2021-12-07
+P100277,Priya,Moore,Female,1977-05-21,Colorado,Private Insurance,2024-06-15
+P100148,Debra,Mendoza,Female,1983-10-26,,Self Pay,2016-11-02
+P100744,Aaliyah,Reyes,Female,1985-07-09,New York,Self Pay,2019-10-24
+P100361,Rebecca,,Female,1994-02-22,,Self Pay,2023-09-05
+P100222,Victoria,Campbell,,1974-11-26,Georgia,Private Insurance,2024-05-29
+P100418,Henry,,Male,1972-02-18,New York,Medicaid,2022-01-02
+P100462,Peter,Nelson,Male,,New York,Medicare,2018-02-12
+P100253,Emily,Thomas,Female,1990-11-26,Pennsylvania,Self Pay,2021-06-30
+P100405,Patrick,Roberts,Male,1986-12-22,Connecticut,Medicare,2022-02-01
+P100826,Angela,,Female,1983-03-22,Florida,Medicaid,2024-01-02
+P100308,,Ramos,Female,1998-02-14,Florida,,
+P100440,Debra,Edwards,Female,1978-05-13,Massachusetts,,2020-03-28
+P100168,,Mitchell,Male,1992-08-19,New York,Private Insurance,2015-08-06
+P100497,Harold,Mendoza,Male,1973-10-12,Tennessee,Medicaid,2026-06-28
+P100446,Aaliyah,Kelly,Female,1953-05-06,,Medicare,2026-10-18
+P100434,Susan,Reyes,Female,1980-07-25,Georgia,Private Insurance,2016-06-26
+P100190,Amanda,Ward,Female,1990-12-03,,Private Insurance,2025-09-17
+P100230,Malik,Robinson,Male,1950-09-07,New York,Medicare,2026-05-02
+P100142,Adam,Ortiz,Male,1944-12-25,Connecticut,Medicare,2023-12-07
+P100674,Cynthia,Sanchez,Female,1983-08-08,New York,Medicaid,2015-10-11
+P100375,Amanda,Edwards,Female,1972-11-07,Delaware,Private Insurance,2017-01-21
+P100392,Nathan,Chavez,Male,1974-11-29,New York,Private Insurance,2016-02-22
+P100393,Evelyn,Hill,Female,1977-07-08,California,Private Insurance,2015-10-05
+P100006,Luis,Haddad,Male,1997-03-12,New York,,2025-09-01
+P100866,Mary,Kim,Female,1989-05-31,Mississippi,Private Insurance,2025-10-01
+P100071,Jonathan,Jackson,Male,1989-03-13,Pennsylvania,Private Insurance,2020-01-26
+P100919,Heather,Ramirez,Female,1976-09-28,,Private Insurance,2025-05-20
+P100772,Janet,Cook,Female,1955-09-08,Massachusetts,Medicare,2021-05-01
+P100748,Joseph,Thompson,Male,1984-03-26,New Jersey,Self Pay,2017-11-11
+P100547,Diego,Flores,Male,1973-11-25,New York,Medicaid,2024-06-28
+P100743,Sofia,Kim,Female,1939-03-15,Florida,Medicare,2020-10-12
+P100363,John,Jackson,Male,1990-06-20,Florida,Private Insurance,2021-02-24
+P100448,Rachel,Scott,Female,1979-12-19,New Jersey,Private Insurance,2021-09-07
+P100032,Cheryl,Okafor,Female,1999-12-13,Pennsylvania,Private Insurance,2018-02-23
+P100642,Carol,Price,Female,,California,Private Insurance,2018-05-04
+P100022,Rebecca,Thomas,Female,1954-11-25,New Jersey,Medicare,2025-06-26
+P100628,Olivia,Cox,Female,1966-03-29,New Jersey,Private Insurance,2018-03-19
+P100214,Jason,Adams,Male,1979-05-17,New York,,2025-07-24
+P100662,Nicole,Gomez,Female,1947-02-15,,Medicare,2017-03-04
+P100840,Joyce,Scott,Female,1947-08-01,,Private Insurance,2023-10-17
+P100060,Andre,Ward,Male,1957-02-12,New Jersey,Medicaid,2023-06-08
+P100132,Margaret,,Female,1950-04-09,Tennessee,Medicare,2023-06-24
+P100158,Barbara,Rodriguez,Female,1971-12-05,New York,,2026-01-31
+P100727,Laura,Kim,Female,1952-03-08,Massachusetts,Medicare,2026-08-04
+P100128,Ruth,Cruz,Female,1977-09-09,Connecticut,Private Insurance,2022-07-22
+P100053,Olivia,Okafor,Female,1991-05-05,New York,Medicare,2024-03-28
+P100240,Raymond,Hughes,Male,1939-12-20,New York,Medicare,2025-11-02
+P100795,Jennifer,Sanders,Female,1953-10-26,California,Medicare,2026-08-11
+P100005,Malik,Bailey,Male,1954-03-15,Delaware,Private Insurance,2025-09-08
+P100453,Omar,Reed,,1975-10-14,Pennsylvania,Medicaid,2022-12-21
+P100860,Joseph,Allen,Male,1986-03-25,Louisiana,Private Insurance,2023-10-11
+P100486,Charles,Edwards,Male,1957-07-01,New Jersey,Private Insurance,2018-04-16
+P100959,Virginia,Carter,Female,1958-10-11,New York,Medicare,2026-06-18
+P100618,Julie,Rogers,Female,1969-04-09,Massachusetts,,2022-06-24
+P100020,Amy,Allen,Female,1952-11-19,Massachusetts,Medicare,2019-09-23
+P100541,Kelly,Wood,Female,1967-06-06,New York,Self Pay,2025-07-02
+P100186,Katherine,Hall,Female,1932-07-09,Delaware,Medicare,2015-04-22
+P100681,Melissa,Gutierrez,,1949-08-24,Tennessee,Medicaid,2024-05-25
+P100402,Kyle,Ramirez,Male,1980-09-19,Pennsylvania,Private Insurance,2025-06-23
+P100609,Shirley,Price,Female,1998-04-25,New York,Private Insurance,2023-10-11
+P100784,Anna,Perez,Female,1953-02-27,New Jersey,,2022-01-10
+P100581,Victoria,Johnson,Female,1978-07-27,New Jersey,Self Pay,2025-03-14
+P100887,Debra,,Female,1961-09-14,Kentucky,Medicaid,2024-04-19
+P100570,Jennifer,Thomas,Female,1965-05-14,New Jersey,Private Insurance,2020-05-07
+P100615,Zachary,Schmidt,,1964-07-10,New York,Private Insurance,2026-08-31
+P100538,Brenda,Chavez,Female,1937-08-03,New York,Medicare,2019-05-13
+P100038,Christine,Cooper,Female,1989-09-13,North Carolina,Tricare,2025-04-01
+P100258,Elizabeth,Chavez,Female,1945-04-11,,Medicare,2020-11-03
+P100533,William,Anderson,Male,1971-01-03,Florida,Private Insurance,2022-07-20
+P100498,Andrea,Garcia,Female,1951-01-10,,Medicare,2022-09-02
+P100490,Miguel,Brown,Male,1994-06-08,New Jersey,,2025-05-27
+P100156,Jerry,Okafor,Male,1992-03-10,Massachusetts,,2025-06-15
+P100466,Judith,Collins,Female,1975-03-02,Pennsylvania,Private Insurance,2023-06-02
+P100634,John,Flores,Male,1983-11-30,Georgia,Private Insurance,2018-10-24
+P100223,Debra,Garcia,Female,1964-10-27,Connecticut,Private Insurance,2025-11-03
+P100873,Fatima,Long,,1957-04-25,New Jersey,Medicare,2024-04-11
+P100841,Aaron,Price,,1986-01-31,Tennessee,Medicaid,2026-11-19
+P100116,Keith,Edwards,Male,1947-03-06,Pennsylvania,Medicare,2018-07-09
+P100197,Victoria,Miller,Female,1968-02-07,Ohio,Private Insurance,2016-12-23
+P100278,Lisa,Gomez,Female,1959-05-25,Maryland,Medicaid,2019-08-31
+P100712,Joseph,Hughes,Male,1996-02-29,New York,Private Insurance,2020-05-10
+P100749,Timothy,,Male,1998-02-18,Massachusetts,Medicare,2026-04-28
+P100858,Mei,Schmidt,Female,1991-05-02,Illinois,Self Pay,2024-08-11
+P100241,Evelyn,Cook,Female,1966-03-13,New York,Private Insurance,2020-05-30
+P100469,Melissa,Hill,Female,1973-03-13,,Self Pay,2025-07-29
+P100267,Harold,Long,Male,1950-04-08,New York,Medicare,2023-05-16
+P100300,Lisa,Kim,Female,1974-08-26,Pennsylvania,Private Insurance,2022-10-27
+P100594,Victoria,Allen,Female,,Florida,Medicaid,2016-06-02
+P100322,Gloria,Patel,Female,1980-02-28,Delaware,Private Insurance,2025-03-01
+P100545,Scott,Hughes,Male,1978-05-31,Connecticut,Medicaid,2015-11-03
+P100157,Miguel,Miller,Male,1975-01-21,New York,Medicaid,2026-01-24
+P100423,Jacob,Young,Male,1979-01-13,Virginia,Medicaid,2020-12-11
+P100161,Jerry,Nguyen,Male,1975-04-18,,Tricare,2024-08-23
+P100426,,,Male,1993-04-11,Maryland,Medicaid,2026-03-10
+P100914,Brenda,Robinson,Female,1964-10-15,Georgia,Private Insurance,2020-02-19
+P100939,Anthony,Kim,Male,1973-05-02,New Jersey,Medicaid,2026-01-07
+P100229,Heather,Parker,Female,1999-02-06,California,Self Pay,2025-03-10
+P100150,Brian,Flores,,1989-02-16,Texas,Tricare,2025-02-20
+P100652,Karen,Price,Female,1987-09-02,Colorado,Private Insurance,2016-06-02
+P100801,Nancy,Rogers,Female,1967-12-16,Arizona,Private Insurance,2024-07-06
+P100702,Brenda,Haddad,Female,2000-09-24,New Jersey,Tricare,2022-05-23
+P100090,Anthony,Cox,Male,1974-10-05,New York,Private Insurance,2026-06-03
+P100010,Nathan,Jones,Male,1984-04-05,North Carolina,Private Insurance,2016-01-15
+P100431,Ximena,Davis,Female,1963-07-07,Maryland,Private Insurance,2026-07-15
+P100695,William,Robinson,Male,1956-07-21,Florida,Medicare,2025-04-03
+P100206,Dennis,Torres,Male,1954-10-30,Ohio,Private Insurance,2018-10-05
+P100200,Janet,,,1961-04-24,New York,,2017-07-29
+P100201,Cynthia,Scott,,1956-06-10,California,Medicaid,2016-10-22
+P100878,,Cox,Male,1944-09-10,New York,Medicare,2019-01-05
+P100511,Brian,Morales,Male,1963-05-10,New York,Medicaid,2021-11-25
+P100134,Jessica,Green,Female,1989-01-15,New Jersey,Private Insurance,2021-06-13
+P100338,Julie,Wood,Female,1979-08-16,New Jersey,Private Insurance,2026-09-21
+P100764,Daniel,Long,Male,1988-09-09,Georgia,Medicaid,2020-08-05
+P100941,Diane,Smith,Female,,New York,Medicare,2021-10-18
+P100781,Harold,King,Male,1950-06-02,New Jersey,Medicare,2024-09-17
+P100052,Dorothy,Sanchez,Female,1988-02-19,New York,Medicaid,2025-06-09
+P100354,Hannah,Rivera,Female,1960-05-15,New York,Medicaid,2021-12-15
+P100729,Jessica,O'Brien,Female,1993-08-12,Illinois,Private Insurance,2024-08-28
+P100728,Carlos,Anderson,Male,1966-12-24,New York,Private Insurance,2022-07-09
+P100666,Christian,Turner,Male,1952-04-21,Maryland,Medicare,2020-07-03
+P100035,Nicole,Rivera,Female,1987-12-27,,Private Insurance,2021-11-23
+P100551,Frank,Campbell,Male,1970-09-19,,Private Insurance,2024-07-25
+P100565,Gloria,Bailey,Female,1961-10-01,New Jersey,Private Insurance,2024-12-18
+P100601,Robert,Wright,Male,2001-10-10,Illinois,Private Insurance,
+P100626,,Rodriguez,Male,1980-09-25,New York,Private Insurance,2016-10-14
+P100861,Sofia,Bennett,Female,1941-12-18,California,Medicare,2015-03-13
+P100503,Jack,Cruz,Male,1976-10-05,Maryland,Private Insurance,2017-01-16
+P100391,Betty,Bennett,Female,1994-07-11,New York,Private Insurance,2024-03-18
+P100747,Emily,Garcia,Female,1961-02-14,New York,Private Insurance,2025-09-12
+P100765,,Cox,Female,1964-07-09,Pennsylvania,Private Insurance,2024-05-27
+P100084,Arjun,Sanders,Male,1981-07-02,New York,Medicaid,2025-01-26
+P100189,Miguel,Kelly,Male,1945-12-03,New Hampshire,Private Insurance,2024-06-26
+P100180,Christine,Kim,Female,1986-12-05,New York,Medicaid,2024-08-13
+P100118,Judith,Rogers,Female,1969-01-05,Massachusetts,Medicaid,2023-02-23
+P100798,Jeremy,Hughes,Male,1956-09-25,New York,Medicare,2025-09-06
+P100650,Rachel,Alvarez,Female,1955-01-07,Washington D.C.,Medicare,2023-02-18
+P100745,Donald,Thompson,Male,1989-04-01,New York,Private Insurance,2023-10-12
+P100442,John,Reyes,Male,1959-03-27,New Jersey,Private Insurance,2020-01-19
+P100056,Ava,Foster,Female,1962-10-03,New York,Private Insurance,2025-06-01
+P100687,Fatima,,Female,1963-06-18,New Jersey,Medicaid,2025-03-16
+P100018,Miguel,Adams,Male,1979-04-24,Virginia,Private Insurance,2023-02-04
+P100698,,Ramirez,Male,1955-03-13,New Jersey,Private Insurance,2019-06-28
+P100573,Justin,,Male,1937-04-05,Maryland,Medicaid,2020-07-10
+P100924,Margaret,Morgan,Female,1957-03-04,Maryland,Medicare,2025-08-12
+P100069,Aaliyah,Ross,Female,1975-02-08,Montana,Private Insurance,2024-01-20
+P100017,Mark,Richardson,Male,1988-11-25,Pennsylvania,Private Insurance,2018-09-09
+P100514,Heather,Nelson,Female,1989-08-22,Massachusetts,Private Insurance,2019-04-16
+P100276,Emma,Chavez,,1979-11-28,Pennsylvania,Private Insurance,
+P100608,Gregory,Evans,Male,1938-05-24,Connecticut,Medicare,2022-10-19
+P100461,Douglas,Castillo,Male,1957-04-10,,Private Insurance,2017-10-19
+P100138,Stephen,Wang,Male,2002-08-21,North Carolina,Private Insurance,2022-03-06
+P100665,Lauren,Foster,Female,1943-06-22,,Medicare,2016-11-03
+P100371,Douglas,Jackson,Male,1990-09-25,New York,Medicaid,2019-03-19
+P100441,Carolyn,Wright,Female,1983-04-21,New Jersey,Private Insurance,2018-07-17
+P100268,Emma,Thomas,Female,1978-11-06,New York,Private Insurance,2016-06-29
+P100081,Noah,Mendoza,Male,1945-05-01,Louisiana,Medicaid,2026-03-20
+P100925,Angela,Thompson,Female,1966-07-28,New York,Private Insurance,2019-12-08
+P100438,Thomas,Wood,Male,1951-07-16,Rhode Island,Private Insurance,2025-08-07
+P100460,Henry,Haddad,Male,1991-01-21,New York,Medicaid,2019-08-09
+P100288,Amy,Watson,Female,1961-01-22,New Jersey,Private Insurance,2026-11-19
+P100522,Jason,King,Male,1974-04-05,,Private Insurance,2025-09-28
+P100562,James,Wang,Male,1993-01-10,Pennsylvania,Private Insurance,2025-03-06
+P100413,Megan,Rogers,,1975-04-28,Connecticut,Private Insurance,2026-01-18
+P100082,Stephanie,Haddad,Female,1966-09-02,Delaware,Medicaid,2024-07-13
+P100637,Elizabeth,,Female,1999-04-19,Massachusetts,Private Insurance,2024-11-29
+P100940,Lauren,Martin,Female,1979-11-10,New York,Self Pay,2026-04-19
+P100016,Larry,Reyes,Male,,Pennsylvania,Medicare,2019-08-02
+P100881,Shirley,Bailey,Female,1964-12-24,New York,Self Pay,2025-12-16
+P100424,Joshua,Stewart,Male,1979-07-07,New Jersey,Private Insurance,2025-12-20
+P100410,Brenda,Cooper,Female,1957-08-15,Florida,Medicare,2023-12-18
+P100805,James,Walker,Male,1952-05-04,New Jersey,Self Pay,2023-08-30
+P100960,Virginia,Gutierrez,Female,1988-01-08,New Jersey,Private Insurance,2022-05-02
+P100829,Kevin,Foster,Male,1996-12-21,New York,Medicaid,2026-02-04
+P100766,Thomas,Wang,Male,1997-04-21,Pennsylvania,Medicaid,2024-03-07
+P100819,Matthew,Howard,Male,1972-10-23,Pennsylvania,Private Insurance,2022-07-21
+P100436,Christian,Wang,,1953-05-21,Alabama,Medicare,2023-08-13
+P100281,Ava,Diaz,Female,1962-11-25,Delaware,Private Insurance,2016-11-13
+P100680,Nancy,Robinson,Female,1990-08-12,Tennessee,Private Insurance,2021-08-31
+P100477,Walter,McCarthy,Male,1966-08-26,New Jersey,Private Insurance,2026-08-06
+P100175,Barbara,,Female,1975-07-14,Tennessee,Medicaid,2019-07-27
+P100408,Peter,Anderson,Male,1950-11-07,Ohio,Self Pay,2016-01-06
+P100014,Anna,Wood,Female,1956-05-11,Massachusetts,,
+P100292,Martha,Rodriguez,Female,1995-06-21,New York,Medicaid,2025-07-15
+P100672,Steven,Gomez,Male,1955-06-22,Massachusetts,Medicare,2024-03-04
+P100470,Robert,Brown,Male,1941-04-23,Massachusetts,Medicare,2025-05-10
+P100548,Debra,Thomas,Female,1939-07-02,Virginia,Medicare,2018-07-05
+P100089,Shirley,Walker,Female,1948-08-31,New Jersey,Medicare,2025-06-27
+P100080,,Taylor,Male,1955-01-17,New York,Medicaid,2016-01-29
+P100337,,Johnson,Female,1956-09-12,New York,Medicaid,2025-11-19
+P100742,Megan,Peterson,Female,1963-12-26,Illinois,Private Insurance,2023-11-03
+P100403,Sandra,Cruz,Female,1950-07-14,Connecticut,Medicare,2016-08-11
+P100315,Sofia,Edwards,Female,1962-08-09,New Jersey,Medicaid,2021-11-24
+P100335,Megan,Howard,Female,1993-08-20,Connecticut,Private Insurance,2025-04-13
+P100612,Catherine,Wood,Female,1998-10-16,New Jersey,Medicare,
+P100411,Gary,Walker,Male,,New York,Medicaid,2017-06-15
+P100632,Hannah,White,Female,,Georgia,Private Insurance,2023-09-03
+P100219,Nicholas,Cox,Male,1992-11-03,Pennsylvania,Medicaid,2024-12-24
+P100170,Joan,James,Female,1999-07-24,North Carolina,Self Pay,2025-01-23
+P100619,Jacqueline,Rogers,Female,1980-11-06,New Jersey,Medicaid,2023-02-14
+P100540,Kevin,Clark,Male,1986-01-11,Florida,Medicaid,2024-10-14
+P100762,Lisa,Chen,Female,1971-10-18,New York,Private Insurance,2015-01-26
+P100933,Deborah,Lopez,Female,1951-12-21,New Jersey,Private Insurance,2016-01-29
+P100279,Sofia,Cruz,Female,1973-12-28,Connecticut,Medicaid,2019-03-10
+P100792,Olivia,Hall,Female,1970-10-20,Massachusetts,Private Insurance,2019-04-03
+P100004,Betty,Hill,Female,1964-12-27,Virginia,Private Insurance,2024-07-07
+P100814,Matthew,Kowalski,Male,1940-02-17,Tennessee,Medicare,2021-08-26
+P100464,Helen,Reyes,,1965-03-17,Pennsylvania,Private Insurance,2026-01-03
+P100791,Gerald,Hughes,Male,1960-05-29,Virginia,Tricare,2018-01-08
+P100821,Joseph,Walker,Male,1977-02-01,New York,Medicaid,2024-05-06
+P100767,Brenda,Ramirez,Female,1935-12-19,,Medicare,2023-11-11
+P100733,Maria,Collins,Female,1938-12-07,Connecticut,Medicare,2018-02-16
+P100575,Wei,Bennett,Male,1936-05-29,Maryland,Medicare,2023-11-09
+P100882,Larry,,Male,1948-03-06,California,Medicare,2022-05-08
+P100528,Wei,Schmidt,Male,1948-09-19,New York,Medicare,2024-03-18
+P100857,Betty,Ruiz,Female,1966-11-05,New York,Private Insurance,2025-05-07
+P100386,Andrea,Hill,,1978-09-09,California,Private Insurance,2023-12-09
+P100259,Diego,Allen,,1962-10-16,New York,Private Insurance,2021-06-23
+P100518,Rebecca,Carter,Female,1979-03-24,Massachusetts,Self Pay,2026-09-27
+P100945,Jason,Robinson,Male,1949-05-21,Pennsylvania,Private Insurance,2026-04-09
+P100869,Emily,Cook,Female,1962-12-04,Arizona,Tricare,2021-01-01
+P100075,Ruth,Morris,Female,1976-04-07,Maine,Private Insurance,2026-07-30
+P100867,Rachel,Hughes,Female,1954-09-19,Massachusetts,Private Insurance,2019-01-09
+P100173,Nicole,Anderson,Female,,New York,Private Insurance,2022-05-08
+P100307,Camila,Reed,Female,1955-02-15,Massachusetts,Medicare,2025-05-15
+P100928,Larry,Martin,Male,1985-07-19,New York,Self Pay,2022-06-02
+P100182,Pamela,Ruiz,Female,1992-01-16,New York,Self Pay,2020-04-09
+P100443,Samuel,Murphy,Male,1985-02-05,New York,Self Pay,2026-02-04
+P100450,Patricia,Sanchez,Female,1978-12-11,New York,Private Insurance,2025-09-07
+P100586,Brenda,Kowalski,Female,1996-11-04,Virginia,Private Insurance,2020-12-20
+P100266,Stephen,Gonzalez,Male,1949-05-14,Texas,Medicaid,2026-10-13
+P100964,Melissa,Morgan,Female,1946-03-26,Connecticut,Medicare,2018-02-05
+P100890,Lauren,Moore,Female,1985-08-23,New York,Private Insurance,2025-08-24
+P100554,Joshua,Morales,Male,1949-09-13,Pennsylvania,Medicare,2025-06-04
+P100344,Rebecca,Torres,Female,1981-11-17,Delaware,Medicare,2019-02-10
+P100428,Ronald,King,Male,1963-09-08,New York,Private Insurance,2023-09-15
+P100285,Susan,Parker,Female,1961-07-17,Florida,Medicaid,2026-05-06
+P100357,,,Male,1983-01-20,Michigan,Medicaid,2026-09-20
+P100735,Steven,Lopez,Male,1967-10-16,Connecticut,Self Pay,2015-12-02
+P100473,Shirley,Williams,Female,1978-03-02,New York,Private Insurance,2026-03-31
+P100935,Jessica,Rogers,Female,1979-11-29,Illinois,Tricare,2017-10-16
+P100591,Douglas,Long,Male,1971-03-29,New York,Private Insurance,2017-04-05
+P100106,Jacqueline,Carter,Female,1950-02-14,California,Medicare,2020-03-20
+P100491,Kelly,Ward,Female,1997-06-11,New York,Private Insurance,2023-10-28
+P100582,Donald,Moore,Male,1959-11-30,Washington D.C.,Tricare,2023-08-13
+P100703,Douglas,Parker,Male,1977-10-17,Pennsylvania,Private Insurance,2018-03-19
+P100508,Angela,Robinson,Female,1958-07-13,Pennsylvania,Medicare,2022-06-30
+P100321,Jacqueline,Martin,,1993-12-18,New Hampshire,Tricare,2026-08-17
+P100379,Megan,Thompson,Female,1956-10-01,,Private Insurance,2024-09-21
+P100578,Christina,Carter,Female,1954-08-28,Florida,Medicare,2026-08-19
+P100109,Kelly,Foster,Female,1974-04-12,New York,Private Insurance,2023-12-10
+P100199,Kathleen,Haddad,Female,1948-09-06,Arizona,Medicare,2021-01-05
+P100577,Lisa,Patel,Female,1951-04-05,Pennsylvania,Medicare,2023-04-15
+P100621,Judith,Wright,,1972-09-25,Pennsylvania,Self Pay,2015-10-29
+P100512,Brandon,Martinez,Male,1985-04-05,New Jersey,Private Insurance,2020-07-20
+P100086,Gary,Parker,Male,2000-08-30,Massachusetts,Private Insurance,2020-04-20
+P100108,Larry,Allen,Male,1981-01-11,Pennsylvania,Private Insurance,2023-02-06
+P100558,Priya,Moore,Female,1952-04-17,Ohio,Medicare,2025-08-24
+P100803,Andrew,Ortiz,Male,1967-01-14,Connecticut,Medicaid,2025-03-04
+P100917,Dorothy,Jackson,Female,1950-10-28,Florida,Medicare,2020-03-08
+P100283,William,Johnson,Male,1952-06-04,New York,Medicare,2026-09-10
+P100760,Larry,Watson,Male,1991-12-19,Georgia,Private Insurance,2025-03-13
+P100557,Nancy,Chen,Female,1953-02-27,Connecticut,Private Insurance,2015-08-25
+P100320,Angela,Long,Female,1959-01-17,Texas,Medicaid,2022-06-02
+P100916,Anthony,Ross,Male,1979-03-29,Rhode Island,Private Insurance,2019-04-06
+P100903,Joan,Cooper,Female,1967-01-28,Pennsylvania,Private Insurance,2025-01-24
+P100208,Amy,Patel,Female,1943-05-02,New York,Medicare,2023-02-22
+P100136,Gary,Kowalski,,1960-08-17,Florida,Private Insurance,2023-11-27
+P100544,Tyler,Lewis,,1972-12-08,New York,Medicaid,2022-12-28
+P100561,Barbara,Turner,Female,1971-12-26,Delaware,Private Insurance,2023-08-07
+P100181,Gregory,Gutierrez,Male,1946-11-07,New Jersey,Medicare,2019-08-03
+P100567,Christine,Parker,Female,1942-06-10,New Jersey,Medicare,2017-09-01
+P100850,Jeffrey,Peterson,,1987-10-08,,Private Insurance,2021-07-09
+P100898,Diane,Martinez,Female,1933-03-21,New Hampshire,Medicare,2015-06-20
+P100572,George,Wang,Male,1981-09-08,Pennsylvania,Medicaid,2023-11-24
+P100603,Gregory,Sanchez,Male,1955-01-21,New Mexico,Medicare,2020-12-11
+P100929,Mei,Rogers,Female,1937-04-09,New Jersey,Medicare,2024-07-18
+P100370,Kyle,Brooks,Male,1973-03-23,,,2021-04-15
+P100474,Brandon,Ramirez,Male,1978-07-15,New York,Self Pay,2021-02-06
+P100865,Kimberly,Wright,Female,1970-05-14,New York,Medicare,2017-08-18
+P100510,Nancy,Gutierrez,Female,2000-09-12,New York,Private Insurance,2025-03-17
+P100055,Nancy,Haddad,Female,1961-04-23,Louisiana,Private Insurance,2021-08-14
+P100523,Deborah,Scott,,1961-12-06,New York,Private Insurance,2016-05-14
+P100753,Joyce,Miller,,1956-10-06,Pennsylvania,Private Insurance,2021-04-16
+P100571,Patrick,Campbell,,1953-02-16,Pennsylvania,Medicare,2018-12-31
+P100262,Joan,Parker,Female,1987-12-07,New Jersey,Private Insurance,2020-03-28
+P100414,Ashley,Carter,Female,1981-05-10,New York,Medicaid,2015-02-19
+P100683,Samantha,Myers,Female,1953-05-02,New York,Self Pay,2018-01-08
